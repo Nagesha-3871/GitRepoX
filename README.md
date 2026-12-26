@@ -4,7 +4,7 @@
 
 GitRepox is a lightweight, open-source tool designed to transform public GitHub repositories into unique, animated 2D visuals. Whether you are showcasing your portfolio on LinkedIn or analyzing project metrics, GitRepox generates high-quality GIFs that highlight repository stats and content in a "Data Galaxy" format.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)] 
+[Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)
 ## ✨ Features
 
 *   **🌌 Data Galaxy Visualization:** Converts README keywords into a rotating, animated galaxy of data points.
